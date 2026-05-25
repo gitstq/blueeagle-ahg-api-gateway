@@ -1,0 +1,5 @@
+# BlueEagle AI Gateway - Python Dependencies
+# 蓝鹰AI网关 Python 依赖
+
+openai>=1.0.0
+python-dotenv>=1.0.0

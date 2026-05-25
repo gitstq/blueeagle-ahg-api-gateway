@@ -1,0 +1,26 @@
+{
+  "name": "blueeagle-ai-gateway-examples",
+  "version": "1.0.0",
+  "description": "BlueEagle AI Gateway - Examples for Node.js",
+  "type": "module",
+  "main": "example.mjs",
+  "scripts": {
+    "start": "node example.mjs",
+    "gpt4o": "node -e \"require('./example.cjs').exampleGPT4o()\"",
+    "claude": "node -e \"require('./example.cjs').exampleClaude()\"",
+    "gemini": "node -e \"require('./example.cjs').exampleGemini()\""
+  },
+  "keywords": [
+    "ai",
+    "openai",
+    "claude",
+    "gemini",
+    "api-gateway",
+    "blueeagle"
+  ],
+  "author": "BlueEagle AI",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}
